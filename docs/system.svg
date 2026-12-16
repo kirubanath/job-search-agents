@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="626" viewBox="0 36 1060 626" role="img" aria-label="Five agent jobs read their instructions from Google Docs, keep state in a Google Sheet, read job sites through helpers, and hand drafts to a person who submits and sends everything himself.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="626" viewBox="0 36 1060 626" role="img" aria-label="Four chats read their documents from Google Docs, keep state in a Google Sheet, read job sites through helpers, and hand drafts to a person who submits and sends everything himself.">
   <style>
 text{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 .d-a{font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;font-size:10px;fill:#566170;text-anchor:middle}
@@ -27,7 +27,7 @@ text{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 
   <rect class="d-bx" x="30" y="205" width="150" height="80" rx="3"/>
   <text class="d-t" x="46" y="240">Me</text>
-  <text class="d-s" x="46" y="259">start a job, decide</text>
+  <text class="d-s" x="46" y="259">start a chat, decide</text>
   <rect class="d-bx" x="30" y="455" width="150" height="80" rx="3"/>
   <text class="d-t" x="46" y="490">Employers</text>
   <text class="d-s" x="46" y="509">forms and recruiters</text>
@@ -40,22 +40,21 @@ text{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
   <text class="d-gs" x="122" y="386">everything myself</text>
 
   <rect class="d-grp" x="260" y="50" width="240" height="440" rx="3"/>
-  <text class="d-g" x="275" y="74">FIVE JOBS</text>
-  <text class="d-s" x="275" y="92">each a cold chat on a small model</text>
-  <g class="job" data-job="1" tabindex="0" role="button" aria-label="Job 1, Search"><rect class="d-job" x="275" y="105" width="210" height="56" rx="3"/><text class="d-t" x="290" y="129">1  Search</text><text class="d-s" x="290" y="147">screen, rank, find referrals</text></g>
-  <g class="job" data-job="2" tabindex="0" role="button" aria-label="Job 2, Apply"><rect class="d-job" x="275" y="180" width="210" height="56" rx="3"/><text class="d-t" x="290" y="204">2  Apply</text><text class="d-s" x="290" y="222">one application pack at a time</text></g>
-  <g class="job" data-job="3" tabindex="0" role="button" aria-label="Job 3, Reply"><rect class="d-job" x="275" y="255" width="210" height="56" rx="3"/><text class="d-t" x="290" y="279">3  Reply</text><text class="d-s" x="290" y="297">judge a message, draft a reply</text></g>
-  <g class="job" data-job="4" tabindex="0" role="button" aria-label="Job 4, Call Prep"><rect class="d-job" x="275" y="330" width="210" height="56" rx="3"/><text class="d-t" x="290" y="354">4  Call Prep</text><text class="d-s" x="290" y="372">one-page sheet for a call</text></g>
-  <g class="job" data-job="5" tabindex="0" role="button" aria-label="Job 5, Weekly Review"><rect class="d-job" x="275" y="405" width="210" height="56" rx="3"/><text class="d-t" x="290" y="429">5  Weekly Review</text><text class="d-s" x="290" y="447">clean up, follow-ups, counts</text></g>
+  <text class="d-g" x="275" y="74">FOUR CHATS</text>
+  <text class="d-s" x="275" y="92">three on a small model, one strong</text>
+  <g class="job" data-job="1" tabindex="0" role="button" aria-label="Chat 1, Search"><rect class="d-job" x="275" y="112" width="210" height="56" rx="3"/><text class="d-t" x="290" y="136">1  Search</text><text class="d-s" x="290" y="154">screen, rank the Apply list</text></g>
+  <g class="job" data-job="2" tabindex="0" role="button" aria-label="Chat 2, Apply"><rect class="d-job" x="275" y="204" width="210" height="56" rx="3"/><text class="d-t" x="290" y="228">2  Apply</text><text class="d-s" x="290" y="246">people first, then applications</text></g>
+  <g class="job" data-job="3" tabindex="0" role="button" aria-label="Chat 3, Top companies"><rect class="d-job" x="275" y="296" width="210" height="56" rx="3"/><text class="d-t" x="290" y="320">3  Top companies</text><text class="d-s" x="290" y="338">monthly sweep, referral first</text></g>
+  <g class="job" data-job="4" tabindex="0" role="button" aria-label="Chat 4, Main"><rect class="d-job" x="275" y="388" width="210" height="56" rx="3"/><text class="d-t" x="290" y="412">4  Main</text><text class="d-s" x="290" y="430">decisions, replies, call prep</text></g>
 
   <line class="d-ln" x1="180" y1="232" x2="258" y2="232" marker-end="url(#ah)"/>
-  <text class="d-a" x="220" y="224">paste line</text>
+  <text class="d-a" x="220" y="224">command</text>
   <line class="d-ln" x1="260" y1="262" x2="182" y2="262" marker-end="url(#ah)"/>
   <text class="d-a" x="220" y="280">drafts</text>
 
   <rect class="d-grp" x="580" y="50" width="460" height="190" rx="3"/>
   <text class="d-g" x="595" y="74">MEMORY · GOOGLE DOCS</text>
-  <text class="d-s" x="595" y="92">each job reads its documents in full at the start</text>
+  <text class="d-s" x="595" y="92">each chat reads its documents in full at the start</text>
   <circle class="d-cn" cx="1040" cy="50" r="9.5"/><text class="d-ct" x="1040" y="54">1</text>
   <g data-j="1 2 3 4 5"><rect class="d-bx" x="592" y="105" width="138" height="118" rx="3"/>
   <text class="d-t" x="604" y="130">Procedure</text>
@@ -72,7 +71,7 @@ text{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
   <rect class="d-bx" x="580" y="270" width="460" height="90" rx="3"/>
   <text class="d-g" x="595" y="294">STATE · GOOGLE SHEET</text>
   <text class="d-t" x="595" y="316">The tracker</text>
-  <text class="d-s" x="595" y="336">postings and ranks, referral contacts, interviews, weekly counts</text>
+  <text class="d-s" x="595" y="336">postings and ranks, referral contacts, interviews, today's work</text>
   <line class="d-ln" x1="502" y1="315" x2="578" y2="315" marker-start="url(#ah)" marker-end="url(#ah)"/>
   <text class="d-a" x="540" y="307">read, write</text>
 
@@ -93,11 +92,11 @@ text{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
   <text class="d-g" x="275" y="544">REFINEMENT LOOP</text>
   <circle class="d-cn" cx="1040" cy="520" r="9.5"/><text class="d-ct" x="1040" y="524">3</text>
   <rect class="d-bx" x="275" y="557" width="220" height="46" rx="3"/>
-  <text class="d-s" x="288" y="577">A strong model writes</text><text class="d-s" x="288" y="593">the job documents</text>
+  <text class="d-s" x="288" y="577">A strong model writes</text><text class="d-s" x="288" y="593">the documents</text>
   <rect class="d-bx" x="540" y="557" width="220" height="46" rx="3"/>
   <text class="d-s" x="553" y="577">A separate agent audits them</text><text class="d-s" x="553" y="593">against the originals</text>
   <rect class="d-bx" x="805" y="557" width="220" height="46" rx="3"/>
-  <text class="d-s" x="818" y="577">Each job is tested from a cold</text><text class="d-s" x="818" y="593">start on the small model</text>
+  <text class="d-s" x="818" y="577">Each chat is tested from a cold</text><text class="d-s" x="818" y="593">start on the small model</text>
   <line class="d-ln" x1="495" y1="580" x2="538" y2="580" marker-end="url(#ah)"/>
   <line class="d-ln" x1="760" y1="580" x2="803" y2="580" marker-end="url(#ah)"/>
   <path class="d-ln" d="M915 603V622H385V605" marker-end="url(#ah)"/>

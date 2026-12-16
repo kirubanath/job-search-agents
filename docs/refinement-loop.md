@@ -1,6 +1,6 @@
 # The refinement loop
 
-The documents were not written once. They went through a loop of writing, auditing and testing before the first real run.
+The documents of the first version were not written once. They went through a loop of writing, auditing and testing before the first real run.
 
 ## 1. A strong model writes the documents
 
@@ -41,3 +41,7 @@ Last, the search job ran live for a short time on real sites. It found one thing
 | Cold-start round one | about 120 unclear points |
 | Cold-start round two | about 30 smaller points |
 | Live run of the search job | 1 site behaviour (script click versus mouse click) |
+
+## What came after
+
+The loop above made the first version. Real use changed the system more than the tests did (see "History" in the README). The largest lesson was about the structure and not about any one rule: documents that repeat a rule drift apart, and a cleanup that only removes text does not find the contradictions. The restructure of 16 December 2026 gave each kind of content one home. Its check was simple and can be run with code: search every document for ten facts, five answers and five message texts, and expect each one in one place; search for every old document name; and resolve every reference to a section.

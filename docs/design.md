@@ -1,54 +1,52 @@
 # Design
 
-Three decisions shape the whole system. Each one came from a way that a model on its own tends to fail at this kind of work.
+Three decisions shape the system. Each one came from a way that the earlier versions failed.
 
-## 1. Three kinds of content, kept apart
+## 1. One thing in one place
 
-Every job reads three kinds of content, and each kind is written in its own way and lives in its own place.
+Each kind of content has one home, and every other document points to the home and never copies it.
 
-| Kind | Where it lives | How it is written | Why |
-|---|---|---|---|
-| Procedure | The six job documents in jobs/ | Controlled English in the style of ASD-STE100 (build/STE-RULES.md): one instruction in each sentence, a command verb first, one word for one thing, a table for every decision | A small model obeys a short, literal sentence. It drifts on a long or hedged one. |
-| Facts about the person | profile/facts.template.md, and the facts sections at the top of each job | Plain lists and tables: dates, pay bands, years in each skill, what he has never done | The model writes from context, so nothing is invented. A missing fact becomes a marked blank, never a guess. |
-| The person's voice | profile/voice.template.md | Natural English, taught by examples: real messages the person sent and the person's own stories | Rules alone make text sound written by a model. Examples make it sound like the person. |
+| Kind | Where it lives | How it is written |
+|---|---|---|
+| Rules that every chat obeys | chats/start_here.md, section 2 | Short numbered rules. Each chat document opens with one line that points to them |
+| Procedure | One document for each chat, in chats/ | Controlled English in the style of ASD-STE100 (build/STE-RULES.md): one instruction in each sentence, a command verb first, one word for one thing, a table for every decision |
+| Facts about the person | me/me_facts.template.md | Plain lists and tables: dates, pay bands, years in each skill, what he has never done. A missing fact becomes a marked blank, never a guess |
+| Written answers | me/me_answers.template.md | The answers as they go into a form, and a log of every new question a form asked |
+| Stories | me/me_stories.template.md | Each story one time, with one number, and under it its forms: letter, form answer, spoken, interview notes |
+| Voice and message texts | me/me_writing.template.md | Natural English, taught by examples. Every message text is fixed and has a letter. A procedure names a text by its letter |
 
-The voice is never written in controlled English, and the procedure is never written in the person's voice. Mixing them was the source of most early problems: rules got softened into prose, and letters picked up the flat tone of a procedure.
+The first version did the opposite on purpose: each job was self-contained, and shared rules were repeated in every job, so that a small model never had to open a second document. It worked for a few days. Then each rule change had to be made in five places, some copies were missed, and the copies drifted apart. A cleanup that only removed text did not find the contradictions. The restructure made one home for each thing and paid for it with one extra document to read: every chat reads "Start here" first.
 
-For a cover letter the model does not write a story. It copies one approved story word for word and writes only the one or two sentences that link the story to the posting (the bridge). That is the part a model can do well from the posting text. Everything else is the person's own wording, approved once.
+Two places still carry a fact inside a procedure, because the text is handed over as it is: the prompt for a helper that screens postings (a helper reads no document), and the template of the cover letter document.
+
+The voice is never written in controlled English, and the procedure is never written in the person's voice. A message to a person is not written at all: it is copied from a fixed text, and only the brackets are filled. Free-hand messages were the largest source of text that the person had to correct.
 
 ## 2. The human gate
 
-No job sends a message or a connection request to a person. The person sends every message himself.
-
-Applications have a narrow gate. Only the apply job may submit, and only when all of these are true:
-
-- the person gave the permission sentence for this chat;
-- the route is on the job's own table: a one-click application on a job board, or a simple form that needs no account;
-- every value in the form comes from "Facts and Answers";
-- nothing on the way asks for a password, a sign-in, a new account, a one-time code, a CAPTCHA, a payment or a timed test.
-
-Any other row is handed back in one message, with the reason and with the prepared text. LinkedIn is read-only in every job. The tracker records what was submitted and by whom.
+No chat submits an application. No chat sends a message, and no chat presses Connect, Message or Follow. A chat reads, drafts and records, and the person does the rest from one tab of the tracker, in bulk.
 
 This keeps three things true:
 
 - every message that goes out is one the person chose and read;
-- an application that the chat submits holds only facts that the person approved once;
+- every application is one the person looked at;
 - an account, a credential or a test is never touched.
 
-The first version had a wider gate: it submitted nothing. The gate was narrowed after the drafts had been checked by hand for some days, and only for the routes where a wrong answer is unlikely and cheap.
+For some days the apply job could submit on a few safe routes. That was taken back. The saving was small, and the work that matters moved elsewhere: a direct message to the right person does more than a faster application.
 
-## 3. Built for a small model
+LinkedIn is the person's main account. It is read-only in every chat, with a page budget for each run, and all LinkedIn work stops at once on a login wall, a verification step or a limit message.
 
-Each job is one self-contained document read in full from a cold start. A chat on a smaller model gets one paste line (docs/paste-lines.md), opens the documents it names, and needs nothing else.
+## 3. Small models for the routine, one strong chat for judgement
+
+The three routine chats (search, apply, top companies) run on a smaller model from a cold start. The Main chat runs on the strongest model.
 
 What that means in practice:
 
-- Every document has the same eight sections: this job, rules you must never break, words used in this document, steps, decision tables, exact formats, checks before you report, when something is not covered.
-- Rules shared by several jobs are repeated in each one on purpose. A cross-reference to another job document is not allowed, because the chat would have to open it and might not.
+- A routine chat reads "Start here", its own document and the tracker, and nothing else. It does not read the project memory.
+- A routine chat never edits a document. When it meets a case that is not covered, it takes the cautious outcome, keeps the row, and names the case in its report.
 - Every judgement is a table: condition in the first column, outcome in the next.
-- Every cell the job writes has a pattern and one filled example.
-- Every check can be run with code against a fresh read of the tracker, and states what "pass" is.
-- State that must survive a chat lives in the tracker, never in the chat. The search writes one row for each helper in the "Search log" tab, so a new chat continues a run from the log. One cell of that tab holds the date of a LinkedIn limit message, and every job reads it before it opens LinkedIn.
-- When a case is not covered, the job takes the cautious outcome, keeps the row, puts the open question first, and names the case in its report. It never stops to ask when the person is not there.
+- Every cell that a chat writes has a pattern and one filled example.
+- State that must survive a chat lives in the tracker, never in the chat. The search writes one row for each helper in the tab "Search log", so a new chat continues a run from the log.
+- A rule changes only in the Main chat. Main writes each decision into the one document that holds the rule, in the same turn, in its final form: no date of the decision and no note about what it replaced.
+- Main is built to be replaced. Its memory is one document (chats/chat_main.template.md): how the person wants it to work, the open items that the tracker does not show, and a log with the lessons of each Main. When a chat grows long, it hands over, and the next Main starts from that document.
 
-The cost is length: the documents are long, and a change to a shared rule must be made in every job that carries it. The gain is that a cheaper model runs each job the same way every time.
+The person reads only three places: the tab "Today" of the tracker for what to do, one study page for what to learn, and one document before a call. Nothing that he must read goes anywhere else.

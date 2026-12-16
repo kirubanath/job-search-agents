@@ -4,7 +4,7 @@ Every value that differs from one person to the next is a placeholder in double 
 
 The example values are invented. None of them belongs to a real person.
 
-The job documents call the candidate "he" and "him". Change the pronoun everywhere if it does not fit you.
+The documents call the candidate "he" and "him". Change the pronoun everywhere if it does not fit you.
 
 ## Who you are
 
@@ -16,7 +16,8 @@ The job documents call the candidate "he" and "him". Change the pronoun everywhe
 | {{home_city}} | The city you live in and will work from. The documents assume you do not relocate. | Kochi |
 | {{years_experience}} | Your total years of work experience, the true figure, as a whole number. | 3 |
 | {{degrees}} | Your degrees in one line, so that a helper can judge "5 years with a Bachelor's or 3 with a Master's". | B.E. in Computer Engineering; no Master's |
-| {{alumni_groups}} | The schools and former employers whose alumni you ask for referrals, in the order to try them. Each one is also a LinkedIn People page keyword. | Example Institute of Technology, then Example University, then Initech |
+| {{alumni_group_1}} | The school whose alumni you ask first for referrals. It is also a LinkedIn People page keyword. | Example Institute of Technology |
+| {{alumni_group_2}} | The second school, asked after the first. | Example University |
 | {{current_employer}} | The company you work at now (or left last). The documents never name anything from it beyond its name. | Contoso AI |
 | {{previous_employer}} | The employer before that. | Initech |
 | {{project_a}} | Your main piece of past work that is a manuscript, not a publication. The documents never call it published. Leave the rules out if you have none. | Project Alpha |
@@ -33,7 +34,7 @@ The job documents call the candidate "he" and "him". Change the pronoun everywhe
 
 ## Pay
 
-The pay table in the jobs has four bands and three values. {{pay_high}}, {{pay_mid}} and {{pay_floor}} set the bands. {{pay_target}} is the lower end of the quoted ranges and the "acceptable" line. Write each value with its unit, as you would say it.
+The pay table in "Me: Facts" has four bands and three values. {{pay_high}}, {{pay_mid}} and {{pay_floor}} set the bands. {{pay_target}} is the lower end of the quoted ranges and the "acceptable" line. Write each value with its unit, as you would say it.
 
 | Placeholder | What goes there | Example (invented) |
 |---|---|---|
@@ -43,7 +44,6 @@ The pay table in the jobs has four bands and three values. {{pay_high}}, {{pay_m
 | {{pay_floor}} | The private floor. It is never written in any text you send. A stated band below it is out. Between it and {{pay_target}}, you decide after the first call. | 22 LPA |
 | {{pay_line_no_band}} | The exact pay line when no band is stated or found. | 24 to 30 LPA fixed, flexible for the right role and hours |
 | {{current_pay}} | Your current pay as you state it when asked. It never changes. | 25 LPA fixed |
-| {{pay_usd}} | The figure for a required pay field that takes only US dollars, as a plain number. | 30000 |
 
 "In digits" in the tables means the same value written as a plain number for a number-only box, for example 2600000 for 26 LPA.
 
@@ -51,29 +51,28 @@ The pay table in the jobs has four bands and three values. {{pay_high}}, {{pay_m
 
 | Placeholder | What goes there | Example (invented) |
 |---|---|---|
-| {{search_keywords}} | The keywords of your LinkedIn searches, in order. [keyword n] in "Job 1 Search Sites" is item n. | AI engineer; machine learning engineer LLM; forward deployed engineer; ... |
 | {{linkedin_geo_id}} | The LinkedIn geoId of {{home_city}}. Run one LinkedIn job search for the city and copy the number after geoId= from the address. | 100000001 |
 | {{home_city_slug}} | {{home_city}} as a job site writes it in an address: lower case, hyphens for spaces. | kochi |
 | {{naukri_city_slug}} | The city part of a Naukri search address for {{home_city}}. Run one search on Naukri and copy it. | kochi |
-| {{target_companies}} | The companies whose careers sites you walk, in order. The first four are walked every run. | Acme AI, Northwind Labs, Globex, Initech |
 | {{strict_loop_companies}} | The companies where a failed interview loop bars a new interview for six to twelve months, so that you prepare before a technical round or a timed test. | Globex, Northwind Labs |
-| {{excluded_firms}} | The large IT services and outsourcing firms that a helper leaves out without opening the card. | Initech Services, Umbrella Consulting |
 
 ## Where things live
 
 | Placeholder | What goes there | Example (invented) |
 |---|---|---|
-| {{drive_folder}} | The name of the Google Drive folder that holds the documents and the tracker. | Job Search |
+| {{drive_folder}} | The name of the Google Drive folder that holds the documents and the tracker. It is also the name of the Claude project. | Job Search |
+| {{drive_folder_id}} | The id of that folder (the last part of its address). | 1AbCdEfGhIjKlMnOpQrStUvWxYz012345 |
 | {{tracker_sheet_id}} | The id of the Google Sheet "Job Search Tracker" (the long string in its address between /d/ and /edit). | 1AbCdEfGhIjKlMnOpQrStUvWxYz0123456789abcdEF |
 | {{resume_doc}} | The title of the Google Doc that holds your resume. | Resume Alex Example |
 
-## Other documents the jobs name
+## Other documents the chats name
 
-The jobs also name some documents that this repository does not ship, because they hold only one person's material. Make your own, or remove the steps that open them.
+The chats also name some documents and pages that this repository does not ship, because they hold only one person's material. Make your own, or remove the steps that open them.
 
 | Document | What it holds |
 |---|---|
-| "Interview Prep Bank" | Section 1 short-tenure answers; section 2 stories S1 to S12 for interviews; section 3 topics by round; section 4 questions by interviewer; section 5 a company research checklist; section 6 a day-of checklist; section 8 the questions actually asked. |
-| "Projects Plan", "ML Basics Plan", "Past Work Study Guide" | Study material for technical rounds, named in table 5.1 of "Job 4 Call Prep". |
-| "Application Form Kit" | A page with the form values laid out for copying: personal details, start date, notice and pay, employment, education, skills, publications, short and long answers, job board profiles. |
-| "Profile Text" | The resume and profile wording, with a part "Updating later" for the dated tasks of "Job 5 Weekly Review". |
+| "Interview prep by company" | A Google Doc that you read before a call. The tab "Before every call" holds what you say on every call. Then one tab for each company, in two parts: the company and the role, and what you say. A tab "Template" holds that shape. |
+| The study page | Your study material for technical rounds, in one place. |
+| "Application Form Kit" | A page with the form values laid out for copying: links; education, employment and skills; publications. It holds no value of its own: every value is copied from "Me: Facts" and "Me: Answers". |
+| "Default cover letter" | The letter for an ask that names no role. |
+| A work sample | One document that you can share on a call. |

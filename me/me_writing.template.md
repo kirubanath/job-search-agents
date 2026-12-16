@@ -1,4 +1,4 @@
-# Voice and Examples
+# Me: Writing
 
 This document teaches the model how to write any text that goes out as {{candidate_name}}: cover letters, form answers, referral asks, messages to recruiters and follow-ups. It is not a procedure. It tells the model how the text must sound, and it gives examples to take the tone from.
 
@@ -89,12 +89,12 @@ What changed: the resume sentence became one spoken line; the long ask became "C
 
 A long answer is any answer over about 100 words, or a screening question that asks for years plus a worked example. For every long answer:
 
-- Check "Long answers" in "Application Form Kit" first and reuse or adapt the closest one. Write from scratch only when none fits.
+- Check "Long answers" in "Me: Answers", section 5, first and reuse or adapt the closest one. Write from scratch only when none fits.
 - Write it the way he would explain it to someone across a table: full, flowing sentences, in the order things happened.
 - Put the honest split of years first, for example "[n] years, the last [m] months of it on a live product".
 - Use "I" for what he personally did or decided, and "we" only for team facts such as the evaluation runs.
 - No label-style fragments, no slogan as a last line, no clipped staccato sentences. A lesson is fine when it is said plainly in his own words.
-- Take stories from section 2 of "Interview Prep Bank".
+- Take stories from "Me: Stories".
 - Never invent a fact: leave a marked blank such as [CONFIRM: ...] and ask him before the text is used.
 
 ## 2. Words and phrases he never uses
@@ -155,7 +155,7 @@ He approves the stories, their opening lines and the assembly steps once. After 
 
 - The job text (pasted, or read from the link). If neither is available, ask for the paste; do not write from the title alone.
 - The company name, the exact role title, and where the letter goes (a required letter field, an optional field, a character-limited "why us" box, or an email to a recruiter). If not stated, assume an optional portal field.
-- This document (sections 1 and 2, the description of the {{current_employer}} work below and the stories below), section 1 "Fixed details" of "Facts and Answers", and the resume. Nothing else.
+- This document (sections 1 and 2, the description of the {{current_employer}} work below and the stories below), "Me: Facts", and the resume. Nothing else.
 
 ### How to describe the {{current_employer}} work
 
@@ -169,6 +169,13 @@ Write here the framing to use whenever a letter mentions {{current_employer}}, i
 - In progress, always "adding" and never "built": [features not yet shipped].
 
 Never give customer names, internal system names, scoring inputs, segment names or playbook contents.
+
+### Proof blocks (what he brings)
+
+Write three or four blocks of two to four sentences, one for each kind of job that you apply to. Each block is proof, in plain words, that you can do that work. A letter uses one block. An email to a person (text D of section 5) uses the first two sentences of one block.
+
+- Proof 1, for [kind of job]: [the block].
+- Proof 2, for [kind of job]: [the block].
 
 ### How a letter is assembled
 
@@ -202,39 +209,7 @@ Story to use, by what the job mostly is (fill in your own stories; the private e
 
 ### The stories
 
-Each block holds the story's opening line, then its body, exactly as they go into a letter. Under each block are the two credentials lines for that story. The model copies both word for word, and does not shorten, reorder or reword them.
-
-How to write one of your own: a true thing only you could say as the first line, often with one dry turn in it; then what the problem was, what you decided and why, and what happened, in five to eight plain sentences; one number where one exists; no adjectives about yourself.
-
-The two stories below are fictional samples. They show the form only. Write your own.
-
-#### Story 1. The cache that lied (fictional sample)
-
-Shows judgement.
-
-```
-The fastest fix I ever shipped was the one I took back a day later.
-
-At Initech our search answers came from a model, and they were slow. I added a cache in front of the model, and the answers came back in a tenth of the time. The next morning a user showed me an answer about a price that had changed overnight. The cache was serving yesterday's truth. So I took it out, and put it back only for questions whose answers do not change, with a short expiry for the rest. It was slower than my first fix and right every time.
-```
-
-Credentials line: "Since then I have built LLM systems at {{current_employer}} for [n] years."
-
-Short credentials line: "Since then I have built LLM systems at {{current_employer}}."
-
-#### Story 2. The test set we wrote by hand (fictional sample)
-
-Shows care in evaluation.
-
-```
-For two weeks my most useful tool was a spreadsheet of 200 questions I wrote myself.
-
-At {{current_employer}} the team wanted to change the model under our assistant, and every demo looked fine. Demos are where models look best. So I wrote 200 real questions from our support tickets, with the answer a good engineer would give, and scored both models on them. The new model was better on 170 and much worse on 12, all of them about one product. We switched, and kept the old model for that one product until a fix landed.
-```
-
-Credentials line: "Before {{current_employer}} I spent [n] years at {{previous_employer}} building [what]."
-
-Short credentials line: "Before {{current_employer}} I spent [n] years at {{previous_employer}}."
+The stories, with their opening lines and credentials lines, are in "Me: Stories". Copy a story word for word.
 
 ### The bridge
 
@@ -258,7 +233,7 @@ A gap: mention one only when the posting's main requirement is something he has 
 - Short, at most 190 words: use the short credentials line, and put "I can start from {{earliest_start}}." straight after it as the only close.
 - A story is never cut to meet a length.
 - A character-limited box, such as "why do you want to work here": the opening line, the turn of the story in two or three sentences, and the bridge. See section 4.
-- A specific prompt ("describe a system you took to production"): do not send a letter. Check "Long answers" in "Application Form Kit" first and reuse or adapt the closest one. Otherwise answer from the stories, by the rule under "Long answers" in section 1.
+- A specific prompt ("describe a system you took to production"): do not send a letter. Check "Long answers" in "Me: Answers", section 5, first and reuse or adapt the closest one. Otherwise answer from the stories, by the rule under "Long answers" in section 1.
 
 ### Voice
 
@@ -278,7 +253,7 @@ A gap: mention one only when the posting's main requirement is something he has 
 
 ### Hard bans
 
-The pattern: one line for each claim he may make only in a fixed form, and one line for each claim he never makes. Fill them in from {{claims_never_made}} and from table 5.4 of "Job 4 Call Prep".
+The pattern: one line for each claim he may make only in a fixed form, and one line for each claim he never makes. Fill them in from {{claims_never_made}} and from "Me: Facts", section 7.
 
 - {{current_employer}} details come only from the resume, the description above and the stories above. No customer names, no internal system names, no numbers that are in none of them.
 - No claim the resume cannot back.
@@ -333,7 +308,7 @@ Mapping: [word count] words; story 1; posting fact: LLM answers for other compan
 
 This section is for a "Why do you want to work here" box on a form that has no cover letter field. A short note box, such as the note to the hiring team on Instahyre or Wellfound, takes the three-line "why this role" paragraph instead.
 
-The three-line "why this role" paragraph of an application pack is not built here. It has no story, and it follows section 1.
+The three-line "why this role" paragraph of an application is not built here. It has no story, and it follows section 1.
 
 Rules:
 
@@ -357,113 +332,151 @@ Mapping: [character count] characters; story 2; posting fact: evaluation, routin
 
 ## 5. Messages to people who can refer him
 
-Each message here is a LinkedIn message from one person to another, not a letter. Write it the way he would type it to someone he respects.
+Each message here is a LinkedIn message from one person to another, not a letter. Write it the way he would type it to someone he respects. The ask comes first, the text is short, and it has one polite phrase at most.
 
-How to write one:
+Every text below is fixed. Copy it word for word and fill in only the brackets. Use the company's own job id and link, never a job board's. Texts A to H are the first messages that the apply chat prepares. Texts J to S are the messages by relationship.
 
-- Three to five short sentences, with contractions and everyday words. One ask in each message.
-- Open with what links him to the person, when the Referrals row states it: the same college, the same team at a past employer, a first-degree connection. State only the link the row gives. Never invent a shared memory, a past conversation or closeness.
-- Say what he does in one spoken clause ("I've been building LLM agents for about [n] years"), not in resume lines. No list of skills.
+### How to write a message
+
+- Two to four short sentences, with contractions and everyday words. The ask is the first sentence. One ask in each message. A connection note has at most 200 characters where possible and never more than 300. A referral ask has at most 60 words before the list of roles.
+- Open with what links him to the person, when the Referrals row states it: the same college, the same team at {{previous_employer}}, a first-degree connection. State only the link the row gives. Never invent a shared memory, a past conversation or closeness.
+- Give one proof in words that anyone understands (a LinkedIn message never has a sentence about his years of experience, because the resume carries it): "[one proof in plain words]", "[a second proof in plain words]". Use a proof only in an email or in a message to a person he already knows, never in a connection note. Use the words a recruiter uses, not the words of your team. Never name {{current_employer}} in a first message: the reader does not know it. Do not write that he is "in {{home_city}}": he has not moved there yet. Write "in {{home_city}}" for the role only. No list of skills.
 - Name the role and its job id or link, so the person can find it.
-- Ask plainly and make it easy to say no ("No worries if it's not possible").
-- One polite line near the start, thanks at the end.
-- Keep the resume, the email address and form details for the reply after the person says yes.
+- Ask plainly. In a referral ask, make it easy to say no in three words ("Totally fine if not"). A connection note has no such line.
+- No polite opener: no "hope things are going well", no "sorry to message out of the blue", no "no worries at all". One closing phrase at most, and it is the one in the fixed text: "Totally fine if not, and thank you either way." in a referral ask, "Thank you." in a connection note, and "Thanks a lot," above his name in an email.
+- A referral ask before he applies says "My resume is attached" in place of "I can send my resume" (his rule: the role title, the company's own job id and link, and the resume go in the first message). Keep the email address and the form details for the reply after the person says yes.
 - First names for everyone, senior people included.
-- When two people at one company are asked, word the two messages differently.
+- When two people at one company are asked, word the two messages differently. For connection notes, the different wordings are texts C, C2 and C3.
 - Start from the version for that relationship and fill it in for the role at hand. Put each message in its own code block.
 - Where he knows the person well, tell him to add one line of his own at the top: "If you know [name] well, add a line of your own at the top." Never write that line for him.
 - At most one exclamation mark, and only to a person he knows.
 
-### Which version to use
+### Which text to use
 
-The relationship comes from the person's row in the Referrals tab. A referral ask comes before the application: with a first-degree connection or an alumnus, he sends the ask first and applies cold two days later if there is no reply. Some companies cannot attach a referral once an application exists. Say this whenever you name such a person.
+The relationship comes from the person's row in the Referrals tab. A referral ask comes before the application: with a first-degree connection or an alumnus, he sends the ask first and applies cold two days later if there is no reply. Some companies cannot attach a referral once an application exists (name them in "Me: Facts"). Say this whenever you name such a person.
 
-| Who the person is | Has he applied? | Version to use |
+| **Who the person is** | **Has he applied?** | **Text to use** |
 |---|---|---|
-| Someone he knows (first-degree connection) | No | Someone he knows, before applying |
-| Alumnus he does not know (one of {{alumni_groups}}), not connected | Any | Connection note to an alumnus (at most 200 characters), then the alumnus message once connected |
-| Alumnus he does not know, connected | No | Alumnus he does not know |
-| Someone he knows, or an alumnus | Yes | Someone he knows or an alumnus, when he has already applied |
-| Hiring manager or engineer on the team, connected | Yes (sent after applying) | Cold note to a hiring manager or an engineer |
-| Hiring manager or engineer on the team, not connected | Yes (sent after applying) | Cold connection note (at most 200 characters) |
-| Recruiter at the company, no link to him | Yes (sent after applying) | Cold note to a recruiter |
-| Anyone who has agreed to refer him | Any | After someone agrees to refer him |
-| Anyone who has not replied after three working days | Any | Follow-up after three working days (once only) |
-| Anyone, when he has an earlier application at the same company | Yes | Add the one line for an earlier application |
+| Someone he knows (first-degree connection) | No | J |
+| Alumnus he does not know (a school or a former employer), not connected | Any | A (the connection note, at most 300 characters), then K once connected |
+| Alumnus he does not know, connected | No | K |
+| Someone he knows, or an alumnus | Yes | L |
+| Hiring manager or engineer on the team, connected | Yes (sent after applying) | M |
+| Hiring manager or engineer on the team, not connected | Yes (sent after applying) | C, C2 or C3, in the form "already applied" |
+| Recruiter at the company, no link to him | Yes (sent after applying) | N; when he is not connected, B in the form "already applied" |
+| Anyone who has agreed to refer him | Any | P |
+| Anyone who has not replied two calendar days after the ask | Any | Q (once only) |
+| Anyone, when he has an earlier application at the same company | Yes | Add R |
 
 Timing line to put under the message: with a first-degree connection or an alumnus, "Send this first. Apply on [date two days out] if there is no reply."; with only a cold contact, "Apply now, then send the note."; with no contact, "No referral contact found. Apply cold."
 
-### The versions (patterns: write your own wording, keep the structure)
+People first: he contacts people before he applies. The direct message to the person hiring. A cold application alone does not work for him: the one time he wrote straight to the person who was hiring, he got a call the next day. So every application gets a direct message, sent on the day he applies. It goes to up to three people for one application (reach as many of the right people as possible): the hiring manager, the recruiter or the person who posted the job, and one engineer or alumnus on that team. Each person gets a message of their own, and nobody gets two. When an email address of the person is published (in the posting, on the company site, or in Notes or the Referrals row of the tracker), the same text also goes as an email: subject "[Role title]: applied today, [one fact]", for example "AI Engineer: applied today, [one fact in a few words]", then the message, then his name, phone number and website. Never guess or build an email address. Use text M when he can message the person, text C, C2 or C3 in the form "already applied" when he is not connected, and text N for a recruiter. The message is short: he applied, who he is in a few words, and one plain ask. It never asks for a call or for minutes of time. It has no "sorry", no "wanted to put a name to the application" and no "I'd love to". A connection note is one of the fixed texts A, B, C, C2 and C3. The direct message is separate from the referral ask and never goes to a person who was already asked for a referral. When the person hiring is not known, write the message with "[first name]" and tell him where to look: on a LinkedIn posting, the box "Meet the hiring team" or the name beside "Posted by".
 
-Each version below keeps the structure and the tone of an approved message. Replace the wording with your own once, approve it, and from then on the model only fills in the brackets.
+### Connection notes: texts A, B, C, C2 and C3
 
-Someone he knows (a first-degree connection), before applying:
+Connection notes. A connection note is the first note to a person he is not connected to. Its texts are fixed: texts A, B, C, C2 and C3 below. Copy them word for word and change only the brackets. He wants a connection note plain, short and polite: who he is in a few words, the role, and "Can we please connect? Thank you.". A connection note never holds a result, a rank, a benchmark name, his years of experience, a request for a call, a number of minutes or a question about the team. His college is named only to an alumnus. His words: everyone knows why we want to connect.
 
-```
-Hi [name], hope things are going well at [Company], and sorry to message out of the blue. I'm wrapping up at {{current_employer}} and looking for my next role, and I saw [Company] has a [role] opening in [{{home_city}} / remote] ([job id or link]). It's close to what I do: I've been building [what you build] for about [n] years. Would you be up for referring me? I can send my resume and whatever the form needs. No worries at all if it's not possible, and thanks a lot either way.
-```
+1. Copy the text word for word. Change only the words in brackets. Do not add a sentence and do not change the ending. Every text is polite on purpose: it says "please" in the ask and ends with "Thank you." or "Thank you so much." Never remove these words (a note without them reads as arrogant).
 
-After {{last_working_day}}, replace "I'm wrapping up at {{current_employer}}" with "I've just finished at {{current_employer}} and I'm looking for my next role".
+2. A connection note never holds: a result, a rank, a benchmark name (for example the name of a leaderboard), his years of experience, his college (except in text A, to an alumnus), a request for a call, a number of minutes, or a question about the team, the work or who is hiring. His reasons: everyone knows why he wants to connect, so a question is pretentious; a result is a boast; the college name makes him sound like a student.
 
-Alumnus he does not know (one of {{alumni_groups}}):
+3. People at one company get different texts. The first manager or engineer gets C, the second gets C2, the third gets C3. A recruiter gets B. An alumnus of {{alumni_group_1}}, {{alumni_group_2}} or {{previous_employer}} gets A.
 
-```
-Hi [name], sorry for the message out of the blue. I'm from [school and batch, or past team], so I'm reaching out as a fellow alum. I'm applying for the [role] role at [Company] ([link]). It's very close to my work: I've been building [what you build] for about [n] years. Would you be open to referring me? If you'd rather chat for ten minutes first, that works too. Thanks either way.
-```
+4. If he already applied to the role, use the second form of the text ("already applied").
 
-Connection note to an alumnus he is not connected to (at most 200 characters):
+5. Check each note before you write it to the Today tab. Count the characters with code: at most 300. Search the note for "[your benchmark name]", "ranked", "years", "minutes", "call", "question" and "one thing". If one of them is there, the note is wrong: write it again from the text.
 
-```
-Hi [name], fellow [group] alum here. I'm applying for [role] at [Company] and had a quick question about the team. Would be great to connect. {{first_name}}
-```
+A. Alumnus. Hi [first name], I'm a fellow [your school] alum ([branch and year]), and I'm applying for the [role] role at [Company]. Would you please consider referring me, or pointing me to the right person? Thank you so much.
 
-Someone he knows or an alumnus, when he has already applied:
+For a second school write "I'm a fellow [second school] alum ([programme and year])". For a former employer write "I was at [employer] too, on the [team] team".
 
-```
-Hi [name], hope things are going well at [Company], and sorry to bother you out of the blue. Quick ask: I applied for [role] ([job id]) on [date] and haven't heard back yet. It's close to what I do: I've been building [what you build] for about [n] years. Could you refer me, or point the recruiter to my application if it's too late for a referral? I can send my resume and the link. No worries if it's not possible, and thanks a lot either way.
-```
+B. Recruiter. Hi [first name], I'm [what you are, in two or three words] applying for the [role] role at [Company]. Can we please connect, so I can send you my resume? Thank you.
 
-Cold note to a hiring manager or an engineer on the team, sent after applying:
+B, already applied. Hi [first name], I'm [what you are, in two or three words] and I applied for the [role] role at [Company] on [date]. Can we please connect? Thank you.
 
-```
-Hi [name], sorry for the cold message. I just applied for the [role] role on your team and wanted to say hello directly. I build [what you build] for a living. At {{current_employer}} I [one result with a number], and before that I [one past result] at {{previous_employer}}. If that sounds relevant, I'd love to talk. Thanks a lot for reading. {{first_name}}
-```
+C. Manager or engineer. Hi [first name], I'm [what you are, in two or three words] applying for the [role] role at [Company]. Can we please connect? Thank you.
 
-Cold connection note (at most 200 characters):
+C, already applied. Hi [first name], I'm [what you are, in two or three words] and I applied for the [role] role at [Company] on [date]. Can we please connect? Thank you.
 
-```
-Hi [name], I just applied for [role] on your team. I build [what you build] in production and would love to connect. {{first_name}}
-```
+C2. Second manager or engineer at the same company. Hi [first name], I'm applying for the [role] role at [Company], and I work on [your field]. Can we please connect? Thank you.
 
-Cold note to a recruiter, sent after applying:
+C2, already applied. Hi [first name], I applied for the [role] role at [Company] on [date], and I work on [your field]. Can we please connect? Thank you.
 
-```
-Hi [name], I applied for [role] ([job id]) today and wanted to put a name to the application. I'm an AI engineer in {{home_city}} with about [n] years in [your field], and I can start from {{earliest_start}}. Happy to share anything that helps. Thanks, {{first_name}}
-```
+C3. Third manager or engineer at the same company. Hi [first name], I saw you work at [Company]. I'm [what you are, in two or three words] applying for the [role] role there. Can we please connect? Thank you.
 
-After someone agrees to refer him:
+C3, already applied. Hi [first name], I saw you work at [Company]. I'm [what you are, in two or three words] and I applied for the [role] role there on [date]. Can we please connect? Thank you.
 
-```
+### Other first messages: texts D, E, G and H
+
+OTHER TEXTS: D, E, G and H. An email (text D) can hold one proof and his years of experience. A connection note cannot.
+
+**D. Email or InMail, before he applies.** Write "To: [address]" as the first line of the cell when it is an email.
+
+Subject: [role] ([job id]) - [what you are], [one fact in a few words]
+
+Hi [first name],
+
+I'm writing about the [role] role at [Company] ([link]). [To a recruiter: "I saw that you hire for this team." To a manager or an engineer: "I believe this role is on your team." To an alumnus: "I'm a fellow [your school] alum ([branch and year])."]
+
+[One sentence on what you do and for how long.] [The first two sentences of one proof block of section 3, chosen by what the job mostly is.]
+
+[To a recruiter, a manager or an engineer: "Could you take a look at my resume, attached, and tell me if it is worth a conversation?" To an alumnus: "Would you be open to referring me? My resume is attached."]
+
+Thanks a lot,
+
+{{candidate_name}}
+
+[your phone number]
+
+**E. After a person accepts or answers.** An alumnus or a connection gets the full referral ask: text K or text P, with the role, the company's job id, the link and the words that the resume is attached. A recruiter or a manager gets: Thanks for connecting, [first name]. Here is the role: [role] ([job id]), [link]. My resume is attached. Could you please take a look? Thank you.
+
+Rule for text E. Copy the version word for word and fill only the brackets. Never write this message free-hand. It never holds a result, a rank, a benchmark name (for example the name of a leaderboard) or a sentence that starts "I built" or "I have built". It never holds a sentence about his years of experience. A person he already applied to and who is not an alumnus gets: Hi [first name], I applied for the [role] role at [Company] on [date] ([job id or link]). Do you know who is hiring for it, and could you pass my name to them or point me to them? My resume is attached. Totally fine if not, and thank you either way. Before you write the row, search the text for "[your benchmark name]", "ranked", "built" and "years". If one of them is there, the text is wrong: write it again from the version.
+
+**G. Small company, after he applied (the founder, the CTO or the manager).** If he is not connected to the person: text C, already applied. If he has an email address: text D, with "I applied on [date]" in the first sentence.
+
+**H. Update after he applied, to a person who was asked before.** Hi [first name], a quick update: I've applied for [role] ([job id]) today. Thanks again.
+
+### Messages by relationship: texts J to S
+
+J. Someone he knows (a first-degree connection), before applying:
+
+Hi [name], quick ask: would you be open to referring me for the [role] role at [Company] in [{{home_city}} / remote]? The role: [role] ([job id]), [link]. My resume is attached. Totally fine if not, and thank you either way.
+
+K. Alumnus he does not know (a school or a former employer):
+
+Hi [name], [school, branch and year / second school and year / ex-employer, team] here. Would you be open to referring me for the [role] role at [Company]? The role: [role] ([job id]), [link]. My resume is attached. Totally fine if not, and thank you either way.
+
+Connection note to an alumnus he is not connected to: text A.
+
+L. Someone he knows or an alumnus, when he has already applied (the "I applied, please flag it" note):
+
+Hi [name], quick ask: I applied for the [role] role ([job id]) at [Company] on [date]. Could you refer me, or point the recruiter to my application? My resume is attached. Totally fine if not, and thank you either way.
+
+M. Cold note to a hiring manager or an engineer on the team, sent after applying:
+
+Hi [name], I just applied for the [role] role on your team ([job id or link]). Can we please connect? Thank you.
+
+Cold connection note, sent after applying: text C, C2 or C3 in the form "already applied". A recruiter gets text B in the same form.
+
+N. Cold note to a recruiter, sent after applying:
+
+Hi [name], I applied for the [role] role ([job id]) today. Could you take a look at my application, or point me to the hiring manager?
+
+P. After someone agrees to refer him:
+
 Thanks so much, [name], I really appreciate it. Here's the job link: [link]. My resume is attached and my email is {{email}}. Tell me if the form needs anything else.
-```
 
 Put in the role, the job id, the link, his email and "resume attached". When he has already applied, add the date he applied.
 
-Follow-up after three working days of silence (once only):
+Q. Follow-up after two days of silence (once only):
 
-```
-Hi [name], sorry to nudge, just bumping this in case it got buried. No pressure at all, and thanks again.
-```
+Hi [name], just bumping this in case it got buried. Thank you.
 
-One line to add when he has an earlier application at the same company:
+R. One line to add when he has an earlier application at the same company:
 
-```
 I also applied on [date] for [role] ([job id]), in case that one is easier to flag.
-```
 
-### Real messages he sent
-
-In the private edition, this part held a few real messages he had sent, as examples of the tone, with the note "Do not copy the facts." Put two or three of your own here once you have sent them. They are the strongest teaching material in the document.
+S. Someone he knows at the company who is not the person hiring, and who was not asked for a referral. The message asks that person to pass his name on: "Hi [name], I just applied for [role] at [Company] ([job id or link]). Do you know who is hiring for it, and could you pass my name to them or point me to them? My resume is attached. Totally fine if not, and thank you either way."
 
 ## 6. Messages to recruiters
 
@@ -471,10 +484,10 @@ These go to a company recruiter or a staffing agency, usually as a reply. They a
 
 How to fill them in:
 
-- The pay line comes from "Pay line by band" in section 1 of "Facts and Answers", chosen by the company's band. Never write the private floor.
+- The pay line comes from "Pay line by band" in "Me: Facts", section 6, chosen by the company's band. Never write the private floor.
 - Add "my current pay is {{current_pay}}" only when they asked for current pay.
-- His resume is not sent to an agency until the agency names the company.
-- Start date: last working day {{last_working_day}}, earliest start {{earliest_start}}, {{target_start}} suits best. Never an earlier date.
+- An agency gets his resume also when it has not named the company. The reply asks the company name in the same message.
+- Start date and location come from "Me: Facts", sections 2 and 5. Never a date before {{earliest_start}}, and never "I'm based in {{home_city}}".
 - Hours never make him say no to a role on paper. Hours are asked on the call, and he decides after it.
 - The 14-day check is sent once only.
 - A recruiter who has replied and booked a call gets no follow-up.
@@ -482,7 +495,7 @@ How to fill them in:
 
 ### Which version to use
 
-| The situation | Version to use |
+| **The situation** | **Version to use** |
 |---|---|
 | A recruiter writes about a role that fits | A recruiter writes about a role that fits |
 | The pay band or the location is not known, before a call is booked | Asking the pay band and location before a call |
@@ -493,61 +506,41 @@ How to fill them in:
 | After a recruiter call or a screening call | Thank-you after a call |
 | No reply 14 days after he applied | Checking on an application after 14 days of silence (once only) |
 
-### The versions (patterns: write your own wording, keep the structure)
+### The versions
 
 A recruiter writes about a role that fits:
 
-```
-Hi [name], thanks for reaching out, and for thinking of me for this. The role looks close to what I do: I build [what you build] and run them in production. I'm based in {{home_city}}, looking at roles here or remote, and I can start from {{earliest_start}}. I'm free for a call on [slot 1] or [slot 2]. My resume is attached. Looking forward to hearing more.
-```
+Hi [name], thanks for reaching out, and for thinking of me for this. The role looks close to what I do: [One line on what you do.] [One line on where you are and where you look], and I can start from {{earliest_start}}. I'm free for a call on [slot 1] or [slot 2]. My resume is attached. Looking forward to hearing more.
 
 Asking the pay band and location before a call:
 
-```
 Thanks, [name]. Before we fix a time, could you share the pay band for the role and whether it's based in {{home_city}} or remote? I'd hate to take up your time if we're far apart on either. I'm looking at [pay line for this company], with some room for the right role.
-```
 
 A recruiter proposes a call:
 
-```
 Hi [name], thanks for the quick reply. [Day] works for me: I'm free at [time 1] or [time 2] IST, whichever suits you better. You can send the invite to {{email}}. Looking forward to it.
-```
 
 Saying no, door left open:
 
-```
-Thanks for thinking of me, [name]. I'm going to pass on this one, since [it's office-based outside {{home_city}} / the band is below what I'm looking for]. If an AI engineering role in {{home_city}} or remote comes up, I'd be glad to hear from you. Thanks again, and good luck with the search.
-```
+Thanks for thinking of me, [name]. I'm going to pass on this one, since [it's office-based outside {{home_city}} / the band is below what I'm looking for]. If a role in my field in {{home_city}} or remote comes up, I'd be glad to hear from you. Thanks again, and good luck with the search.
 
-An agency that has not named the company (his resume is not sent until the company is named):
+An agency that has not named the company (the resume is attached, and the reply asks the company name):
 
-```
-Thanks for sharing this, [name]. Before I send my details, could you tell me which company it's for? It would also help to know the fixed pay band and whether it's {{home_city}} or remote. If those fit, I'll send my resume the same day.
-```
+Thanks for sharing this, [name]. I've attached my resume. Could you tell me which company it's for, and check with me before you share my profile with them? It would also help to know the fixed pay band and whether it's {{home_city}} or remote. Happy to get on a call whenever suits you.
 
 Details a company recruiter asked for (role passes screening):
 
-```
-Thanks for reaching out, [name]. The role is close to my work: I build [what you build] in production, in [stack]. The details you asked for: I'm based in {{home_city}} and hybrid is fine; I'm looking at [pay line for this company]; my last working day is {{last_working_day}}, so the earliest I can start is {{earliest_start}}, and {{target_start}} suits best. Resume attached. One question from my side: [the single most important open question]. I'm free for a call on [slot 1] or [slot 2].
-```
+Thanks for reaching out, [name]. The role is close to my work: [One line on what you do.] The details you asked for: [one line on location and work mode]; I'm looking at [pay line for this company]; my last working day was {{last_working_day}}, and I can start from {{earliest_start}}. Resume attached. One question from my side: [the single most important open question]. I'm free for a call on [slot 1] or [slot 2].
 
 (Add "my current pay is {{current_pay}}" only when they asked for current pay.)
 
 Thank-you after a call (the follow-up after a screening call):
 
-```
 Hi [name], thanks for your time today. I enjoyed hearing about [one specific thing you discussed], it's the kind of problem I'd like to work on. Let me know if you need anything from my side for the next step.
-```
 
 Checking on an application after 14 days of silence (once only):
 
-```
 Hi [name], I applied for [role] on [date] and wanted to check it reached the right team. I'm still very interested, and happy to send anything that would help. Thanks for your time.
-```
-
-### A real message he sent
-
-Put one real reply to a recruiter here, with the note "Use it as an example of the tone; do not copy the facts."
 
 ## 7. Check before you show any text
 
@@ -578,10 +571,10 @@ Warmth
 
 Facts and honesty
 
-15. Every fact is in the resume, "Facts and Answers", the {{current_employer}} description in section 3, or the stories in section 3. Nothing is invented. A missing fact is a marked blank such as [CONFIRM: ...].
+15. Every fact is in the resume, "Me: Facts", the {{current_employer}} description in section 3, or the stories in section 3. Nothing is invented. A missing fact is a marked blank such as [CONFIRM: ...].
 16. Nothing from {{current_employer}} is named beyond the company name: no customer names, no internal system names, no scoring inputs, segment names or playbook contents.
 17. The hard bans in section 3 hold.
-18. Pay, notice and dates come from section 1 of "Facts and Answers". A letter has no salary and no notice period beyond "I can start from {{earliest_start}}", and no mention of other applications. No start date is earlier than {{earliest_start}}.
+18. Pay, notice and dates come from "Me: Facts". A letter has no salary and no notice period beyond "I can start from {{earliest_start}}", and no mention of other applications. No start date is earlier than {{earliest_start}}.
 19. Nothing negative about {{current_employer}}, its founders, hours, pay or customers. The reason for moving is what he wants more of.
 20. No compliment about the company. The one sentence about why that company rests on a real fact in the posting, or it is left out.
 21. {{project_a}} is a manuscript. Never write that it is published, and never name a venue for it.
