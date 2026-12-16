@@ -2,7 +2,9 @@
 
 Author: Kirubananth Sankar
 
-I ran my own job search as four chats on Claude. Three of them do the routine work on a smaller model, each from a cold start: one finds and screens roles, one finds the people to contact and prepares the applications, and one sweeps a list of top companies each month. The fourth chat runs on the strongest model and holds the whole picture: it makes the decisions and the rule changes, writes the replies to recruiters, and prepares calls. Google Docs hold the documents (the memory), and one Google Sheet holds the state (the tracker). No chat submits an application or sends a message. I do both myself.
+I ran my own job search on a set of documents that AI agents read. A chat on Claude starts with no memory, so everything it needs is written down: one map, one home for each fact, answer and message text, and one Google Sheet that holds the state (the tracker). The documents are the system. The agents are replaceable, and the main one was replaced many times.
+
+Four chats read those documents. Three of them do the routine work on a smaller model, each from a cold start: one finds and screens roles, one finds the people to contact and prepares the applications, and one sweeps a list of top companies each month. The fourth chat runs on the strongest model and holds the whole picture: it makes the decisions and the rule changes, writes the replies to recruiters, and prepares calls. No chat submits an application or sends a message. I do both myself.
 
 This repository is that system with my personal details taken out. It is a template: the procedures, decision tables, formats and checks are the ones I used; the facts, the pay figures, the stories and the answers are placeholders for yours.
 
